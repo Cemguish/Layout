@@ -1,0 +1,13 @@
+
+<h1>Guard Post Layout</h1>
+
+<p>This Layout Reproduce the guard post floor plan from scratch using the reference PDF. 
+Add annotations, hatch patterns, and dimensions. Use blocks, leaders, and text as needed. 
+Set up viewports with the correct scale, update the title block information, and export/plot the final sheet as a PDF.</p><br />
+
+<h2>Environments and Technologies Used</h2>
+
+- AutoCAD 
+
+<h2>Techniques Used</h2>
+
